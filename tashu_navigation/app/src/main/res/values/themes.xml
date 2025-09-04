@@ -1,0 +1,8 @@
+<!-- values/themes.xml -->
+<resources>
+    <!-- AppCompat/Material3 계열로 상속하세요 -->
+    <style name="Theme.Navigation" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- 필요하면 색/모양 정의 -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+</resources>
